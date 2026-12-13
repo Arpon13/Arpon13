@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="profile_pic_Arpon.jpg" alt="Md. Asif Shahriar Arpon" width="140" />
-
 # Md. Asif Shahriar Arpon
 
 **AI Engineer &nbsp;|&nbsp; Machine Learning & Deep Learning Researcher &nbsp;|&nbsp; GenAI Developer**
