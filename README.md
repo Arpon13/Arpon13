@@ -38,7 +38,7 @@ I build intelligent systems that combine research-driven experimentation with pr
 | | Role | Focus |
 | :-- | :-- | :-- |
 | **2026 – Present** | **Executive, AI**<br />SM Technology, Dhaka | Worked across the AI department on chatbots, RAG systems, model deployment, AI automation and other AI solution projects |
-| **Jan – Mar 2026** | **Jr. AI Developer**<br />Tech Enovative, Dhaka | Chatbots and recommendation systems, LLM and NLP API integration into web applications, deployment |
+| **Sep 2025 – Mar 2026** | **Jr. AI Developer**<br />Tech Enovative, Dhaka | Chatbots and recommendation systems, LLM and NLP API integration into web applications, deployment |
 | **2024 – 2025** | **Jr. Researcher**<br />DIU NLP & ML Lab, Dhaka | Data preprocessing and EDA, ML/DL models for healthcare and agriculture, papers and manuscripts |
 
 <br />
