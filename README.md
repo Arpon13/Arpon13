@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile.png" alt="Md. Asif Shahriar Arpon" width="140" />
+<img src="profile_pic_Arpon.jpg" alt="Md. Asif Shahriar Arpon" width="140" />
 
 # Md. Asif Shahriar Arpon
 
